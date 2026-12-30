@@ -7,7 +7,7 @@
 <p align="left">
   <a href="https://ferhatmedtahar.dev/" target="_blank"><img src="./assets/card-portfolio.svg" width="24%" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ferhatmohamedtahar" target="_blank"><img src="./assets/card-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-  <a href="https://drive.google.com/file/d/1CUg128wTMvATrXTxXZAVVGPt9WbzzAF7/view?usp=sharing" target="_blank"><img src="./assets/card-resume.svg" width="24%" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1N9oQAARE6tTQUlPI48C6U2FZ9M6wZhEM/view?usp=sharing" target="_blank"><img src="./assets/card-resume.svg" width="24%" alt="Resume" /></a>
   <a href="mailto:ferhat@ferhatmedtahar.dev" target="_blank"><img src="./assets/card-email.svg" width="24%" alt="Email" /></a>
 </p>
 
